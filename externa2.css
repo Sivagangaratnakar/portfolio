@@ -1,0 +1,88 @@
+.homebody{
+    background-color:rgb(143, 30, 94);
+    font-family:cursive;
+    text-align: center;
+    font-size: 25px;
+}
+#homep{
+    font-size: 50px;
+    padding: 80px 20px;
+    color: rgb(9, 228, 228);
+    font-family:cursive;
+    font-style:italic;
+    text-align: center;
+    align-items: center;
+    font-size: 25px;
+}
+.aboutbody { margin:0;
+     padding:80px 20px;
+      background:#f8f9fa;
+      background-color:rgb(241, 243, 243);
+       font-family:fantasy;
+       font-size: 25px;
+    
+        
+    }
+h1 { color:#8d1818;
+     margin-bottom:40px; 
+     font: size 1.5em; 
+     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+     
+     }
+.aboutp { 
+    margin:0 auto 40px; 
+    max-width:600px;
+     line-height:1.8;
+     font-style: normal;
+      font-size:1.1em;
+       color:#34495e
+       
+
+}
+.contactbody {
+     margin:0; 
+    padding:60px 20px; 
+    background:#f8f8f8; 
+    font-family:fantasy; 
+    text-align:center;
+    font-size: 25px; ;
+
+    
+}
+.contactp {
+     margin:20px auto;
+      padding:20px;
+       background-color: antiquewhite; 
+       font-style: italic;
+       max-width:400px; 
+       border-radius:8px; 
+       box-shadow:0 3px 10px #ddd 
+    }
+.contacth1 { 
+    color:#333; 
+    margin-bottom:40px
+ }
+a
+ { 
+    color:#0066cc; 
+    text-decoration:none 
+}
+a:hover
+ {
+     text-decoration:underline
+     }
+.skillbody{
+    background-color: #ddd;
+    font-family:fantasy;
+    font-size: 25px;
+}
+.skillh1{
+    color: #34495e;
+    font-style: initial;
+    font-size:18px ;
+}
+.skill1h1{
+    color: #0b5eb1;
+    font-style:normal;
+    font-size: 18px;
+}
